@@ -1,2 +1,4 @@
 this is my first file
 add another file to the folder and commit it.
+file 3 added
+4 no file i want to add
